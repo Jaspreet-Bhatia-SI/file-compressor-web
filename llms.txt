@@ -1,0 +1,14 @@
+# JBSI File Compressor & Format Converter (Web)
+
+> Client-side browser studio to compress and convert Images, SVGs, Office files, and ZIP archives with zero server uploads.
+
+## Capabilities
+- Pure in-browser compression and format conversion (AVIF, WebP, JPG, PNG, SVG, PPTX, DOCX, XLSX, ZIP).
+- Zero-bloat protection prevents saving converted outputs that exceed the input size.
+- Paired with a separate full-featured Python CLI counterpart (`Jaspreet-Bhatia-SI/compressor`).
+
+## Endpoints & Assets
+- `/index.html` — Web compressor interface
+- `/app.js` — Client-side codec & JSZip processing logic
+- `/styles.css` — UI styling
+- `/sitemap.xml` — XML Sitemap
